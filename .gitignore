@@ -1,0 +1,16 @@
+# Dart
+.dart_tool/
+.packages
+build/
+pubspec.lock
+
+# Test coverage
+coverage/
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# OS
+.DS_Store

@@ -1,0 +1,20 @@
+name: dart_pipeline
+description: >-
+  Pass an object through a chain of pipes, each one transforming it and handing it to the next,
+  based on the chain of responsibility pattern.
+version: 1.0.0
+repository: https://github.com/mi-sch-ka/dart-pipeline
+issue_tracker: https://github.com/mi-sch-ka/dart-pipeline/issues
+topics:
+  - pipeline
+  - middleware
+  - chain-of-responsibility
+  - design-patterns
+
+environment:
+  sdk: ^3.0.0
+
+dev_dependencies:
+  coverage: ^1.9.0
+  lints: '>=3.0.0 <7.0.0'
+  test: ^1.25.0

@@ -1,0 +1,13 @@
+# .pubignore replaces .gitignore for 'dart pub publish', so keep the .gitignore rules
+.dart_tool/
+.packages
+build/
+pubspec.lock
+coverage/
+.idea/
+*.iml
+.vscode/
+.DS_Store
+
+# README loads the banner from GitHub, no need to ship it
+doc/banner.webp
