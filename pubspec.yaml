@@ -10,6 +10,9 @@ topics:
   - middleware
   - chain-of-responsibility
   - design-patterns
+screenshots:
+  - description: dart-pipeline logo
+    path: doc/thumbnail.webp
 
 environment:
   sdk: ^3.0.0
